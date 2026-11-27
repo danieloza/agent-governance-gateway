@@ -7,6 +7,9 @@
 [![CI](https://img.shields.io/github/actions/workflow/status/danieloza/agent-governance-gateway/ci.yml?branch=main&style=for-the-badge&label=CI)](https://github.com/danieloza/agent-governance-gateway/actions)
 [![License: MIT](https://img.shields.io/badge/LICENSE-MIT-0F172A?style=for-the-badge)](LICENSE)
 
+> [!NOTE]
+> **Archived** first version of [AGIP](https://github.com/danieloza/agentic-governance-intelligence-platform) (May 2026); AGIP contains and extends this code. See the [lineage](https://github.com/danieloza/agentic-governance-intelligence-platform#lineage).
+
 Agent Governance Gateway is a FastAPI-based prototype for scoped, auditable and revocable access control for enterprise AI agents. Instead of giving agents unrestricted API keys, the gateway supports agent registration, human approval, short-lived scoped credentials, policy checks, PII redaction, tool-level access control and audit logs.
 
 This project is positioned as a governance and access-control layer for internal AI automation across HR, Finance, Legal and Operations workflows. It is not a chatbot. It is the security boundary around agent execution.
